@@ -1,0 +1,104 @@
+@font-face
+{
+  font-family: 'Days';
+  src:url(/src/assets/fonts/Days.ttf) format("truetype");
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Days';
+}
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ecf0f3;
+}
+
+.login-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 320px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.3),
+    0 6px 10px rgba(0, 0, 0, 0.2);
+
+  transition: 0.3s;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+.login-card h1 {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.login-input {
+  width: 100%;
+  height: 40px;
+  padding-right: 40px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 5px rgba(74, 108, 247, 0.4);
+}
+
+.login-password-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.login-icon {
+  width: 17px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 10px;
+  background: #4a6cf7;
+  color: white;
+  font-family: 'Days';
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #3a55d1;
+  transform: translateY(-1px);
+}
+
+.login-error {
+  color: red;
+  text-align: center;
+}
