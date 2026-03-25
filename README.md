@@ -26,6 +26,7 @@ Role-Based Authentication System (admin/user) using React + Firebase.
 
 ## 📂 Project Structure
 
+```bash
 src/
 ├── components/
 ├── context/
@@ -33,6 +34,7 @@ src/
 ├── pages/
 ├── routes/
 ├── services/
+```
 
 ---
 
@@ -45,19 +47,17 @@ npm run dev
 
 ---
 
-##🔐 Roles
+## 🔐 Roles
 
-• admin --> Full user CRUD
-• user --> Limited access
-
----
-
-##🌐 Link
-
-https://app-portfolio-2edc9.web.app/
+- admin --> Full user CRUD
+- user --> Limited access
 
 ---
 
-##👨‍💻 Author
+## 🌐 [Deployed App - Link](https://app-portfolio-2edc9.web.app/)
 
-ISH
+---
+
+## 👨‍💻 Author
+
+[ISH](www.linkedin.com/in/iker-santana-589b04129)
